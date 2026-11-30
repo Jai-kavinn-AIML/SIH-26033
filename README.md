@@ -1,7 +1,7 @@
 # Smart India Hackathon Workshop
 # Date:30 November 2026
-## Reference Number:
-## Name:
+## Reference Number:26009844
+## Name:Jai kavinn.J.S
 
 ## Problem Title
 SIH 26033: Multiple intermediaries reduce farmers earnings and increase consumer prices.
